@@ -1,0 +1,12 @@
+{
+  "name": "walo",
+  "version": "1.0.0",
+  "description": "Wälo personal finance: ask about balances, spending, budgets, debts and investments, and record expenses by chat.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "walo": {
+      "httpUrl": "https://walomoney.com/api/mcp",
+      "timeout": 30000
+    }
+  }
+}
